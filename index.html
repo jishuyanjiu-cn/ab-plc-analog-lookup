@@ -25,11 +25,12 @@ footer{text-align:center;color:#999;font-size:13px;margin-top:20px}
 <div class="card">
 <label>信号类型 / 原始量程</label>
 <select id="range" onchange="calc()">
-<option value="4000,20000,4,20,mA">4-20mA · 原始 4000-20000（1769/1756 工程单位）</option>
+<option value="4000,20000,4,20,mA">4-20mA · 原始 4000-20000（1769 工程单位格式）</option>
+<option value="-20030,30920,4,20,mA">4-20mA · 原始 约-20030~30920（1756-IF8/IF16 整数格式，0-20mA量程）</option>
 <option value="0,32767,4,20,mA">4-20mA · 原始 0-32767</option>
-<option value="6240,31200,4,20,mA">4-20mA · 原始 6240-31200（MicroLogix 1762）</option>
-<option value="3277,16383,4,20,mA">4-20mA · 原始 3277-16383（SLC 1746-NI4）</option>
-<option value="0,10000,0,10,V">0-10V · 原始 0-10000（1769）</option>
+<option value="6241,31206,4,20,mA">4-20mA · 原始 6241-31206（MicroLogix 1762）</option>
+<option value="3277,16384,4,20,mA">4-20mA · 原始 3277-16384（SLC 1746-NI4）</option>
+<option value="0,10000,0,10,V">0-10V · 原始 0-10000（1769 工程单位格式）</option>
 <option value="0,32767,0,10,V">0-10V · 原始 0-32767</option>
 </select>
 <label>原始值（PLC 里读到的数）</label>
